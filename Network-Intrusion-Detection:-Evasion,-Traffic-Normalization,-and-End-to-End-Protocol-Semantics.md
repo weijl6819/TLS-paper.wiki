@@ -1,0 +1,5 @@
+通常绕过NIDS的三种方式：
+	1. The NIDS may lack complete analysis for the full range of behavior allowed by a particular protocol.分析可能不够全面，利用没有分析到的点进行绕过。
+	2. Without detailed knowledge of the victim end-system’s protocol implementation, the NIDS may be unable to determine how the victim will treat a given sequence of packets if different implementations interpret the same stream of packets in different ways. Unfortunately, Internet protocol specifications do not always accurately specify the complete behavior of protocols, especially for rare or exceptional conditions. In addition, different operating systems and applications implement different subsets of the protocols.
+	3. Without detailed knowledge of the network topology between the NIDS and the victim end-system, the NIDS may be unable to determine whether a given packet will even be seen by the end-system.利用网络路径，设置TTL，使得部分包到达目的主机，从而达到绕过的目的。
+	
